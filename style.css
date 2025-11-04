@@ -1,0 +1,99 @@
+.body {
+    background-image: url(9ff00fca-887c-405c-8106-57968b1bd9d8.jpg);
+}
+
+.form-layout {
+    position: absolute;
+    top: 50px;
+    left: 700px;
+    line-height: 30px;
+    background-image: url(9ff00fca-887c-405c-8106-57968b1bd9d8-removebg-preview.png);
+    background-repeat: no-repeat;
+    background-color: rgb(123, 215, 231);
+
+}
+
+.input1 {
+    width: 460px;
+    height: 30px;
+    border-radius: 20px;
+}
+
+.area1 {
+    width: 460px;
+    height: 80px;
+    border-radius: 20px;
+}
+
+button {
+    color: white;
+    background-color: blue;
+    font-size: medium;
+    font-weight: normal;
+    margin-left: 5px;
+    padding-left: 200px;
+    padding-right: 200px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 30px;
+}
+
+fieldset {
+    border-radius: 6px;
+    padding-left: 60px;
+    padding-right: 30px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    border-color: rgb(156, 151, 151);
+    border-radius: 10px;
+}
+
+.logopic {
+    position: absolute;
+    top: 900px;
+    left: 100px;
+}
+
+.lastintro {
+    position: absolute;
+    top: 900px;
+    left: 600px;
+    display: inline-block;
+    word-spacing: 50px;
+    color: white;
+}
+
+.lastheading {
+    position: absolute;
+    top: 900px;
+    left: 990px;
+    color: white;
+    word-spacing: 10px;
+}
+
+.link2 {
+    color: white;
+    position: absolute;
+    top: 950px;
+    left: 600px;
+    line-height: 25px;
+}
+
+.last {
+    position: absolute;
+    top: 950px;
+    left: 990px;
+    line-height: 25px;
+    color: white;
+}
+
+.last:hover {
+    color: blue;
+}
+
+.end {
+    position: absolute;
+    top: 1100px;
+    color: white;
+    font-size: larger;
+}
